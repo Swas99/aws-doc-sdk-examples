@@ -11,4 +11,4 @@ aws-sdk-route53 = { git = "https://github.com/awslabs/aws-sdk-rust", tag = "v0.0
 aws-types = { git = "https://github.com/awslabs/aws-sdk-rust", tag = "v0.0.15-alpha", package = "aws-types" }
 tokio = { version = "1", features = ["full"] }
 structopt = { version = "0.3", default-features = false }
-tracing-subscriber = { version = "0.2.16", features = ["fmt"] }
+tracing-subscriber = { version = "0.3.20", features = ["fmt"] }
